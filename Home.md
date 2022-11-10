@@ -23,6 +23,7 @@
 - 인수 테스트에서 다루어지지 않은 몇가지 코너 케이스들을 추가적으로 테스트합니다.
 
 ### Service Unit Test
+[서비스 단위 테스트](https://github.com/Junh-b/CleanTest/wiki/ServiceUnitTest)
 - 서비스에 대한 테스트는 Usecase(Interface)가 아니라 실제 구현체에 대한 테스트입니다.
 - 서비스는 엔티티와 달리 상태를 가지지 않기 때문에, 화이트 박스 테스트의 형식으로 도메인 영역의 메서드 호출 여부 등을 검증합니다.
 
