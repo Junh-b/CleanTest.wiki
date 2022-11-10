@@ -14,7 +14,7 @@
 ## 테스트 유형
 - 이 페이지에서는 테스트의 개요만을 설명하며, 코드 예시와 자세한 설명은 각각의 서브 페이지에서 이어집니다.
 ### Acceptance Test / 인수 테스트
-[인수 테스트](./AcceptanceTest.md)
+[인수 테스트](https://github.com/Junh-b/CleanTest/wiki/AcceptanceTest)
 - 인수 테스트는 인수 조건인 Acceptance Criteria 만족 여부를 체크하여, 개발의 진척도를 확인하기 위해 작성됩니다.
 
 ### Controller(Web Adapter) Integration Test(선택)
