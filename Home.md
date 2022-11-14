@@ -43,7 +43,9 @@
 - 직접 정의한 Constraint의 경우, 해당 Validator의 테스트를 추가로 작성합니다.
 
 ### Serialization(Response) Test
-- ResponseDto와 ErrorResponse에 대한 json 직렬화를 검증합니다.
+[코드 링크](https://github.com/Junh-b/CleanTest/blob/main/src/test/java/net/junhabaek/tddpractice/common/exception/ErrorResponseTest.java)<br>
+- jackson ObjectMapper를 통해 ResponseDto와 ErrorResponse에 대한 json 직렬화를 검증합니다.
 
 ### Mapper Test
+[Mapper Test](https://github.com/Junh-b/CleanTest/wiki/MapperTest)
 - 각 Layer 사이의 Dto를 매핑하기 위해 사용되는 Mapper를 검증합니다.
