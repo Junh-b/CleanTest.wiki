@@ -38,6 +38,7 @@
 - 프레임워크가 기본적으로 제공하는 findById와 같은 Operation은 검증을 생략합니다.(인수 테스트에 포함)
 
 ### Validation Test
+[Validation Test](https://github.com/Junh-b/CleanTest/wiki/ValidationTest)
 - Usecase 영역에 정의된 Command 객체에 대한 다양한 Instance들을 검증합니다.
 - 직접 정의한 Constraint의 경우, 해당 Validator의 테스트를 추가로 작성합니다.
 
